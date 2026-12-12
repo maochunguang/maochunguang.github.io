@@ -1,0 +1,2 @@
+import{j as e}from"./chunk-G35KUZXD-h0ASSUJE.js";import{En as t,Yt as n,ft as r,jn as i}from"./mermaid.esm.min-CSYEODmC.js";var a={parse:i(async n=>{let r=await e(`info`,n);t.debug(r)},`parse`)},o={version:`12.4.0`},s={parser:a,db:{getVersion:i(()=>o.version,`getVersion`)},renderer:{draw:i((e,i,a)=>{t.debug(`rendering info diagram
+`+e);let o=r(i);n(o,100,400,!0),o.append(`g`).append(`text`).attr(`x`,100).attr(`y`,40).attr(`class`,`version`).attr(`font-size`,32).style(`text-anchor`,`middle`).text(`v${a}`)},`draw`)}};export{s as diagram};

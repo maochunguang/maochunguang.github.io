@@ -1,0 +1,68 @@
+# 编程技术分享（叩叮帽 CodingMore）
+
+> 叩叮帽 CodingMore｜十年大厂后端的 AI 底层原理图解与编程实战博客，同步《AI 底层剧场》视频合集，拆解 Agent、MCP、Harness、推理模型与 Computer Use。
+
+作者：Tommy（叩叮帽 CodingMore） | 官网：https://codingmore.site | 关于作者：https://codingmore.site/intro.html
+
+本站聚焦 AI 底层原理图解（Agent、MCP、Harness、推理模型、Computer Use）、Rust 工程实战、Java 后端架构与高效开发工具，所有文章均提供结构化 60 秒核心结论与图解说明。
+
+## AI 底层剧场
+
+- [给失忆大脑装上手脚：从 LLM、Agent 到 MCP 与 Skill 的 13 个底层概念全图解](https://codingmore.site/ai-theater/ep01-agent-basics.html): 叩叮帽 CodingMore《AI 底层剧场》EP.01 同步文字精读：用一家「密室大厨餐厅」的故事一口气拆穿 LLM、Prompt、Context、Memory、Agent、Search、RAG、Function Calling、MCP、LangChain、Workflow、Skill 与 SubAgent 全部 13 个核心概念。
+- [同一个顶级大模型，为什么两家产品差十倍？图解工业级 Harness 工程与 DeepSeek Harness 底盘](https://codingmore.site/ai-theater/ep02-harness.html): 叩叮帽 CodingMore《AI 底层剧场》EP.02 同步文字精读：拆解 Harness 工程与 DeepSeek Harness 底层架构，图解微内核插件底板、Append-Only 事件流、KV Cache 前缀缓存、长输出截断外置、Code Mode 批处理、Ralph 接力闭环与 Linux Landlock 内核沙盒。
+- [深度思考的真相：为什么 AI「多想几秒」就能变聪明？图解思维链、GRPO、思考预算与模型蒸馏](https://codingmore.site/ai-theater/ep03-reasoning.html): 叩叮帽 CodingMore《AI 底层剧场》EP.03 同步文字精读：用下班顺路跑腿、地库倒车悟「揉库」、午饭纠结症与 4S 店十倍浓缩笔记四个生活类比，彻底拆透思维链 CoT、测试时算力、纯结果强化学习 RL、GRPO、顿悟时刻、过度思考、思考预算与模型蒸馏。
+- [AI 是怎么替你点鼠标刷手机的？图解 Computer Use 与 GUI Agent 底层原理](https://codingmore.site/ai-theater/ep04-computer-use.html): 叩叮帽 CodingMore《AI 底层剧场》EP.04 同步文字精读：拆解 Computer Use 底层逻辑，涵盖视觉-动作闭环、GUI Grounding、DOM 无障碍树、Set-of-Mark、级联误差、间接提示词注入与云端沙盒安全方案。
+- [为什么 AI 总一本正经胡说八道？图解「幻觉」两大底层元凶、三道防线与 3 条防坑铁律](https://codingmore.site/ai-theater/hallucination.html): 叩叮帽 CodingMore《AI 底层剧场 3.0 · 幻觉真相篇》同步文字精读：从瞎编论文、景点闭馆翻车到缝合法条，彻底扒光有损压缩、Next-Token 概率接龙、Temperature 温度、RLHF 考场硬蒙机制与顺从偏差，附行业三道防线、红绿灯风险雷达与 3 条防坑铁律。
+- [上下文窗口到底装了什么？图解 AI 越聊越蠢的三大真相与 3 条满血铁律](https://codingmore.site/ai-theater/context-window.html): 叩叮帽 CodingMore《AI 底层剧场 3.1 · 上下文窗口篇》同步文字精读：彻底拆穿 AI 没有长期记忆、Token 截断挤出、Lost in the Middle 中间迷失、Context Rot 上下文腐烂、平方级算力账与 KV Cache 书签原理，附 3 条让 AI 永远满血的实操铁律。
+- [按下发送后这 10 秒：坐上时光机，亲眼看 AI 怎么把你的话变成回复](https://codingmore.site/ai-theater/ten-second-journey.html): 叩叮帽 CodingMore《AI 底层剧场 3.2 · 10 秒时光旅行篇》同步文字精读：零晦涩黑话，把一次日常 10 秒 AI 回复放慢 1000 倍拆成 5 站完整流程（切词编号、语义地图、读懂语境、全量读题、逐字直播），附 1 秒卡顿排雷指南与 3 招小白提速秘籍。
+
+## 玩转 AI
+
+- [本地搭建chatgpt知识库](https://codingmore.site/aigc/run-knowledge-base.html): 基于 Langchain-Chatchat 在 Win11 + WSL2 + NVIDIA GPU 环境下离线搭建本地知识库问答系统（RAG）的完整实战教程，涵盖 CUDA 验证、模型下载、向量库初始化与 WebUI 启动。
+- [大模型下载的姿势大全](https://codingmore.site/aigc/model-download-tips.html): 汇总开源大模型（Llama、DeepSeek、Qwen 等）四大主流下载方式：Hugging Face（含 hf-mirror 镜像与 huggingface-cli）、魔搭社区 ModelScope、Ollama 一键部署与 GGUF/AWQ 量化版选型指南。
+- [Antigravity反重力必会的10个快捷命令](https://codingmore.site/aigc/antigravity-quick-tips.html): 面向初学者的 Google Antigravity（反重力）斜杠快捷命令实战指南：通俗拆解 /plan、/grill-me、/goal、/btw、/browser、/boost、/swarm、/learn、/compact、/schedule 等 10 大高频命令的用法与真实示例。
+
+## Rust 实战
+
+- [用 Rust 从零实现一个简易 Web 框架](https://codingmore.site/rust-study/rust-my-web-frame.html): 手把手用 Rust 实现支持 #[get("/hello")]、#[post("/hello")]、#[put("/hello")]、#[delete("/hello")] 属性宏路由的简易 Web 框架：拆解 TCP 监听、HTTP 解析、路由分发与过程宏代码生成全链路。
+- [用 Rust 写一个多线程命令行下载工具](https://codingmore.site/rust-study/rust-download-tool.html): 从零用 Rust 实现支持流式写入、实时进度条与 HTTP Range 多线程分片加速的命令行下载工具，附原理图与完整可运行代码。
+- [用rust写一个ai聊天工具](https://codingmore.site/rust-study/rust-ai-chat.html): 用 Rust 结合 clap、reqwest、serde 与 dirs 从零打造命令行 AI 聊天工具 rs-gpt-chat，实现本地 API Key 持久化存储与终端直连 Google Gemini 对话。
+- [rust实现一个gh-pages工具](https://codingmore.site/rust-study/rust-gh-pages-tool.html): 用 Rust 复刻 Node.js gh-pages 工具（gh_page_tool），结合 clap、tempfile 与 fs_extra 采用临时目录隔离方案，一键将静态博客目录安全推送至 GitHub Pages 分支。
+- [rust写一个命令行工具（2）](https://codingmore.site/rust-study/rust-command-tool-2.html): 使用 clap_complete 与 dirs 为 Rust 命令行工具添加 Zsh/Bash Tab 键自动补全脚本生成与自动写入 shell 配置的实战教程。
+- [rust写一个静态博客工具](https://codingmore.site/rust-study/rust-static-blog-tool.html): 用 Rust 结合 clap、pulldown-cmark 与 tiny_http 从零实现类 GitBook 的静态博客生成器 rust-md-site-tool，支持 init、build（目录生成与路径重写）与本地预览服务。
+- [rust写一个命令行工具（1）](https://codingmore.site/rust-study/rust-command-tool-1.html): 使用 Rust 与 clap 4.4、chrono、urlencoding 从零编写开发者命令行工具 my_dev_tool，完整演示 urlencode/urldecode/时间戳转换实现与发布到 crates.io 支持 cargo install 的全流程。
+- [rocket+diesel+mysql项目整合](https://codingmore.site/rust-study/rust-rocket-diesel-web.html): Win11 + WSL2 环境下整合 Rust Rocket 0.5、Diesel 2.1 与 MySQL 8.0 构建 CRUD Web API 的完整避坑指南，涵盖连接池配置、schema 自动生成与统一 JSON 响应结构。
+- [rust宏实现mapstruct](https://codingmore.site/rust-study/rust-macro-mapstruct.html): 参考 Java MapStruct 思路，使用 Rust 类属性过程宏（proc_macro_attribute）与 syn、quote 在编译期自动生成 From trait 结构体映射代码，附完整源码与避坑记录。
+
+## 五分钟 Java
+
+- [五分钟看懂分布式选主算法：ZAB、Paxos 与 Raft 协议通俗指南](https://codingmore.site/java-five-study/choose-master-node.html): 用通俗易懂的生活类比和 Mermaid 流程图，带你彻底搞懂分布式系统为什么要选主，以及 ZAB、Paxos、Raft 三大经典一致性与选主协议的核心原理与区别。
+- [五分钟看懂分布式注册中心：ZooKeeper、Nacos、Eureka 等 6 大框架深度对比](https://codingmore.site/java-five-study/java-register-center.html): 面向初学者的微服务注册中心通俗指南：通过 Mermaid 流程图拆解服务注册与发现全过程、CAP 定理权衡，并横向对比 ZooKeeper、Redis、Consul、Eureka、Nacos、Etcd 六大主流方案与选型建议。
+- [JavaBean复制框架调研](https://codingmore.site/java-five-study/java-bean-copy.html): 横向对比 Spring BeanUtils、Apache PropertyUtils、CGLIB BeanCopier、Dozer 与 MapStruct 五大 JavaBean 属性复制框架的底层原理、用法示例与 JMH 性能压测结果。
+- [五分钟学会java异常处理](https://codingmore.site/java-five-study/java-handle-exception.html): 系统梳理 Java Throwable 异常体系（Error、检查型异常 Checked、非检查型异常 Unchecked）及 16 条线上工程级异常处理最佳实践与避坑指南。
+
+## 工程与开发工具
+
+- [sharex上传到腾讯云cos](https://codingmore.site/dev-tool/sharex-tencent-tos.html): 手把手教你通过 AWS S3 兼容协议将 ShareX 截图工具对接腾讯云 COS 图床，详解 SecretId、Endpoint、存储桶配置与截图自动上传全流程。
+- [开源网盘与私有云存储 Top 20（GitHub 排行）](https://codingmore.site/dev-tool/open-cloud-drive-tool.html): 按最新 GitHub Stars 整理的 20 款最热门开源网盘、自建相册、多网盘聚合挂载、跨设备同步与文件服务器软件，涵盖 Immich、Syncthing、Rclone、MinIO、AList、Copyparty、Nextcloud、Cloudreve、OpenList、JuiceFS 等。
+- [vuepress-hope使用Twikoo评论系统](https://codingmore.site/dev-tool/blog-comment.html): 详解在自有云服务器通过 nvm、tkserver 与 Nginx HTTPS 反向代理自建 Twikoo 评论系统，并接入 vuepress-theme-hope 博客的完整步骤与版本兼容避坑指南。
+- [如何免费申请https证书](https://codingmore.site/dev-tool/https-config.html): 对比云厂商免费 DV 证书、acme.sh、freessl.cn 与 ohttps.com 四种免费 HTTPS/SSL 证书申请与自动续期方案，覆盖 Let's Encrypt 通配符证书与多节点自动部署。
+- [静态博客生成工具Top20（GitHub 排行）](https://codingmore.site/dev-tool/blog-tool.html): 按最新 GitHub Stars 整理的 20 款最热门开源静态博客、技术文档与知识库生成工具，涵盖 Hugo、Docusaurus、Astro、Ghost、Hexo、Halo、VuePress、VitePress、mdBook 等，附详细介绍、适用场景与仓库链接。
+- [开源命令行开发框架 Top 20（GitHub 排行）](https://codingmore.site/dev-tool/command-tool.html): 按最新 GitHub Stars 整理的 20 款最热门开源命令行解析与终端交互（CLI / TUI）开发框架，全面覆盖 Python、Go、Node.js、Rust、C#/.NET、PHP 等主流语言，附详细介绍与仓库链接。
+
+## 玩转 Mac
+
+- [mac自定义输入法](https://codingmore.site/mac-tips/mac-recommend-input.html): macOS 开源输入法「鼠须管（Squirrel / Rime）」深度定制指南：涵盖 Homebrew 与 plum 安装、外观配色皮肤、Emoji、指定应用默认中英文、自定义词典与标点快捷键配置。
+- [Mac 高效开发必备软件清单](https://codingmore.site/mac-tips/mac-must-soft.html): 十年后端开发者的 macOS 装机与效率软件实战清单：涵盖 IDE、终端与 Homebrew 生态、剪贴板、菜单栏管理、系统监控、图床、虚拟机与影音工具，附一键 Homebrew 安装脚本。
+
+## 其他页面
+
+- [关于作者 · 叩叮帽 CodingMore](https://codingmore.site/intro.html): Tommy（叩叮帽 CodingMore），十年大厂后端工程师（用友、腾讯音乐、美团、字节跳动），专注用通俗手绘与工程视角拆解 AI 底层逻辑。
+
+## Optional
+
+- [全站文章纯文本合集 (llms-full.txt)](https://codingmore.site/llms-full.txt): 包含本站所有核心文章的完整 Markdown 正文，便于大模型与 RAG 检索系统一次性读取。
+- [站点地图 (sitemap.xml)](https://codingmore.site/sitemap.xml)
+- [RSS 订阅源 (rss.xml)](https://codingmore.site/rss.xml)
+- [Atom 订阅源 (atom.xml)](https://codingmore.site/atom.xml)
+- [JSON Feed (feed.json)](https://codingmore.site/feed.json)
