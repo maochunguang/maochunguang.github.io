@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 480" width="1920" height="480" fill="none">
+  <defs>
+    <!-- Deep calm slate-navy gradient matching dark mode #242832 -->
+    <linearGradient id="darkBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1C212C"/>
+      <stop offset="50%" stop-color="#222733"/>
+      <stop offset="100%" stop-color="#1C212C"/>
+    </linearGradient>
+
+    <!-- Seamless fade into dark page #242832 -->
+    <linearGradient id="darkBottomFade" x1="0%" y1="68%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#242832" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#242832" stop-opacity="1"/>
+    </linearGradient>
+
+    <!-- Atmospheric luminous glows -->
+    <radialGradient id="darkBlueL" cx="14%" cy="38%" r="30%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#2B6CB0" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#2B6CB0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="darkCoralL" cx="25%" cy="74%" r="22%">
+      <stop offset="0%" stop-color="#FF8C5A" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FF8C5A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="darkCoralR" cx="84%" cy="36%" r="30%">
+      <stop offset="0%" stop-color="#FF8C5A" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#E86A33" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#E86A33" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="darkGoldR" cx="76%" cy="74%" r="24%">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="darkCenterAir" cx="50%" cy="50%" r="32%">
+      <stop offset="0%" stop-color="#232834" stop-opacity="0.82"/>
+      <stop offset="65%" stop-color="#232834" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#242832" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="darkDotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#94A3B8" opacity="0.22"/>
+    </pattern>
+    <pattern id="darkMinorGrid" width="112" height="112" patternUnits="userSpaceOnUse">
+      <path d="M 112 0 L 0 0 0 112" fill="none" stroke="#60A5FA" stroke-width="0.7" opacity="0.1"/>
+    </pattern>
+
+    <radialGradient id="darkGridMaskGrad" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="white" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="white" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="white" stop-opacity="1"/>
+    </radialGradient>
+    <mask id="darkGridMask">
+      <rect width="1920" height="480" fill="url(#darkGridMaskGrad)"/>
+    </mask>
+  </defs>
+
+  <!-- 1. Dark base & luminous glows -->
+  <rect width="1920" height="480" fill="url(#darkBase)"/>
+  <rect width="1920" height="480" fill="url(#darkBlueL)"/>
+  <rect width="1920" height="480" fill="url(#darkCoralL)"/>
+  <rect width="1920" height="480" fill="url(#darkCoralR)"/>
+  <rect width="1920" height="480" fill="url(#darkGoldR)"/>
+
+  <!-- 2. Blueprint grid -->
+  <g mask="url(#darkGridMask)">
+    <rect width="1920" height="480" fill="url(#darkMinorGrid)"/>
+    <rect width="1920" height="480" fill="url(#darkDotGrid)"/>
+  </g>
+
+  <!-- 3. Sweeping blueprint arcs -->
+  <g stroke-linecap="round" opacity="0.6">
+    <path d="M -40 420 Q 340 160 660 290" stroke="#60A5FA" stroke-width="1.3" stroke-dasharray="6 7" opacity="0.35"/>
+    <path d="M 1960 70 Q 1580 320 1260 190" stroke="#FF8C5A" stroke-width="1.3" stroke-dasharray="6 7" opacity="0.35"/>
+    <circle cx="240" cy="240" r="195" stroke="#60A5FA" stroke-width="1" stroke-dasharray="4 8" opacity="0.22"/>
+    <circle cx="1680" cy="240" r="195" stroke="#FF8C5A" stroke-width="1" stroke-dasharray="4 8" opacity="0.22"/>
+  </g>
+
+  <!-- 4. LEFT WING: AI Neural Network + Layered Architecture + Code Card -->
+  <g transform="translate(75, 42)">
+    <g transform="translate(28, 226)">
+      <path d="M 110 88 L 210 124 L 110 160 L 10 124 Z" fill="#60A5FA" fill-opacity="0.12" stroke="#60A5FA" stroke-opacity="0.7" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M 110 56 L 210 92 L 110 128 L 10 92 Z" fill="#2C3242" fill-opacity="0.88" stroke="#94A3B8" stroke-opacity="0.45" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M 110 24 L 210 60 L 110 96 L 10 60 Z" fill="#FF8C5A" fill-opacity="0.16" stroke="#FF8C5A" stroke-width="2" stroke-linejoin="round"/>
+      <line x1="110" y1="6" x2="110" y2="24" stroke="#FF8C5A" stroke-width="1.5" stroke-dasharray="3 3"/>
+      <circle cx="110" cy="5" r="3.5" fill="#FF8C5A"/>
+      <circle cx="110" cy="60" r="4.8" fill="#FF8C5A"/>
+    </g>
+
+    <g transform="translate(18, 24)">
+      <rect x="0" y="0" width="212" height="132" rx="14" fill="#2A303E" fill-opacity="0.82" stroke="#64748B" stroke-opacity="0.45" stroke-width="1.8"/>
+      <line x1="0" y1="30" x2="212" y2="30" stroke="#64748B" stroke-opacity="0.28" stroke-width="1.4"/>
+      <circle cx="18" cy="15" r="4" fill="#FF8C5A" opacity="0.9"/>
+      <circle cx="33" cy="15" r="4" fill="#FBBF24" opacity="0.9"/>
+      <circle cx="48" cy="15" r="4" fill="#4ADE80" opacity="0.9"/>
+      <rect x="18" y="46" width="52" height="7" rx="3.5" fill="#FF8C5A" opacity="0.78"/>
+      <rect x="78" y="46" width="84" height="7" rx="3.5" fill="#60A5FA" opacity="0.36"/>
+      <rect x="34" y="65" width="96" height="7" rx="3.5" fill="#CBD5E1" opacity="0.24"/>
+      <rect x="138" y="65" width="44" height="7" rx="3.5" fill="#4ADE80" opacity="0.48"/>
+      <rect x="34" y="84" width="66" height="7" rx="3.5" fill="#60A5FA" opacity="0.48"/>
+      <rect x="108" y="84" width="68" height="7" rx="3.5" fill="#FBBF24" opacity="0.48"/>
+      <rect x="18" y="103" width="42" height="7" rx="3.5" fill="#FF8C5A" opacity="0.58"/>
+      <g transform="translate(160, 95)" stroke="#60A5FA" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+        <path d="M 8 0 L 0 8 L 8 16"/>
+        <path d="M 26 0 L 34 8 L 26 16"/>
+        <path d="M 20 -2 L 14 18"/>
+      </g>
+    </g>
+
+    <g transform="translate(268, 52)">
+      <g stroke="#60A5FA" stroke-width="1.4" opacity="0.34">
+        <path d="M 24 44 C 72 44, 72 96, 120 96"/>
+        <path d="M 24 44 C 72 44, 72 28, 120 28"/>
+        <path d="M 24 128 C 72 128, 72 96, 120 96"/>
+        <path d="M 24 128 C 72 128, 72 168, 120 168"/>
+        <path d="M 24 212 C 72 212, 72 168, 120 168"/>
+        <path d="M 24 212 C 72 212, 72 246, 120 246"/>
+        <path d="M 120 28 C 168 28, 168 82, 214 82"/>
+        <path d="M 120 96 C 168 96, 168 82, 214 82"/>
+        <path d="M 120 96 C 168 96, 168 182, 214 182"/>
+        <path d="M 120 168 C 168 168, 168 182, 214 182"/>
+        <path d="M 120 246 C 168 246, 168 182, 214 182"/>
+      </g>
+      <path d="M 24 128 C 72 128, 72 96, 120 96 C 168 96, 168 82, 214 82" stroke="#FF8C5A" stroke-width="2.4" stroke-linecap="round" opacity="0.82"/>
+
+      <circle cx="24" cy="44" r="8" fill="#242832" stroke="#60A5FA" stroke-width="2"/>
+      <circle cx="24" cy="128" r="9.5" fill="#FF8C5A" fill-opacity="0.22" stroke="#FF8C5A" stroke-width="2.2"/>
+      <circle cx="24" cy="128" r="3.5" fill="#FF8C5A"/>
+      <circle cx="24" cy="212" r="8" fill="#242832" stroke="#60A5FA" stroke-width="2"/>
+
+      <circle cx="120" cy="28" r="7.5" fill="#242832" stroke="#60A5FA" stroke-width="2"/>
+      <circle cx="120" cy="96" r="10.5" fill="#FF8C5A" fill-opacity="0.22" stroke="#FF8C5A" stroke-width="2.2"/>
+      <circle cx="120" cy="96" r="4" fill="#FF8C5A"/>
+      <circle cx="120" cy="168" r="8" fill="#242832" stroke="#4ADE80" stroke-width="2"/>
+      <circle cx="120" cy="246" r="7.5" fill="#242832" stroke="#60A5FA" stroke-width="2"/>
+
+      <circle cx="214" cy="82" r="11" fill="#FBBF24" fill-opacity="0.22" stroke="#FBBF24" stroke-width="2.2"/>
+      <circle cx="214" cy="82" r="4.2" fill="#FF8C5A"/>
+      <circle cx="214" cy="182" r="8.5" fill="#242832" stroke="#60A5FA" stroke-width="2"/>
+    </g>
+
+    <g transform="translate(244, 46)">
+      <path d="M 0 -11 L 2.8 -2.8 L 11 0 L 2.8 2.8 L 0 11 L -2.8 2.8 L -11 0 L -2.8 -2.8 Z" fill="#FBBF24" opacity="0.9"/>
+    </g>
+  </g>
+
+  <!-- 5. RIGHT WING: Engineering Gears + Agent Pipeline + Eureka Sparks -->
+  <g transform="translate(1335, 38)">
+    <g transform="translate(14, 62)">
+      <path d="M 36 74 H 112 Q 134 74 134 96 V 142 Q 134 164 156 164 H 230" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" opacity="0.46"/>
+      <path d="M 36 196 H 96 Q 116 196 116 176 V 164" stroke="#FF8C5A" stroke-width="2" stroke-dasharray="5 5" stroke-linecap="round" opacity="0.62"/>
+      <path d="M 230 164 H 286 Q 308 164 308 142 V 92" stroke="#FF8C5A" stroke-width="2.2" stroke-linecap="round" opacity="0.72"/>
+
+      <rect x="0" y="54" width="52" height="40" rx="10" fill="#2A303E" fill-opacity="0.88" stroke="#60A5FA" stroke-width="1.8"/>
+      <circle cx="26" cy="74" r="6" fill="#60A5FA" fill-opacity="0.25" stroke="#60A5FA" stroke-width="2"/>
+
+      <rect x="0" y="176" width="52" height="40" rx="10" fill="#2A303E" fill-opacity="0.88" stroke="#4ADE80" stroke-width="1.8"/>
+      <path d="M 18 196 L 24 202 L 35 190" stroke="#4ADE80" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <rect x="172" y="138" width="76" height="52" rx="12" fill="#2A303E" fill-opacity="0.92" stroke="#FF8C5A" stroke-width="2"/>
+      <g transform="translate(194, 156)" stroke="#FF8C5A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 0 0 L 10 8 L 0 16"/>
+        <line x1="15" y1="16" x2="29" y2="16"/>
+      </g>
+    </g>
+
+    <g transform="translate(330, 88)" opacity="0.86">
+      <g transform="translate(92, 92)">
+        <circle cx="0" cy="0" r="62" stroke="#60A5FA" stroke-width="1.8" stroke-dasharray="8 6" opacity="0.4"/>
+        <circle cx="0" cy="0" r="46" fill="#2A303E" fill-opacity="0.78" stroke="#60A5FA" stroke-width="2.2"/>
+        <circle cx="0" cy="0" r="18" fill="#60A5FA" fill-opacity="0.16" stroke="#60A5FA" stroke-width="2"/>
+        <g stroke="#60A5FA" stroke-width="6" stroke-linecap="round">
+          <line x1="0" y1="-55" x2="0" y2="-48"/>
+          <line x1="0" y1="48" x2="0" y2="55"/>
+          <line x1="-55" y1="0" x2="-48" y2="0"/>
+          <line x1="48" y1="0" x2="55" y2="0"/>
+          <line x1="-38" y1="-38" x2="-33" y2="-33"/>
+          <line x1="33" y1="33" x2="38" y2="38"/>
+          <line x1="38" y1="-38" x2="33" y2="-33"/>
+          <line x1="-33" y1="33" x2="-38" y2="38"/>
+        </g>
+      </g>
+      <g transform="translate(168, 178)">
+        <circle cx="0" cy="0" r="30" fill="#FF8C5A" fill-opacity="0.16" stroke="#FF8C5A" stroke-width="2.2"/>
+        <circle cx="0" cy="0" r="11" fill="#242832" stroke="#FF8C5A" stroke-width="2"/>
+        <g stroke="#FF8C5A" stroke-width="5" stroke-linecap="round">
+          <line x1="0" y1="-37" x2="0" y2="-32"/>
+          <line x1="0" y1="32" x2="0" y2="37"/>
+          <line x1="-37" y1="0" x2="-32" y2="0"/>
+          <line x1="32" y1="0" x2="37" y2="0"/>
+          <line x1="-26" y1="-26" x2="-22" y2="-22"/>
+          <line x1="22" y1="22" x2="26" y2="26"/>
+          <line x1="26" y1="-26" x2="22" y2="-22"/>
+          <line x1="-22" y1="22" x2="-26" y2="26"/>
+        </g>
+      </g>
+    </g>
+
+    <g transform="translate(216, 286)">
+      <rect x="0" y="0" width="194" height="92" rx="12" fill="#2A303E" fill-opacity="0.82" stroke="#64748B" stroke-opacity="0.4" stroke-width="1.6"/>
+      <rect x="16" y="18" width="4" height="22" rx="2" fill="#FF8C5A"/>
+      <rect x="28" y="21" width="96" height="7" rx="3.5" fill="#E2E8F0" opacity="0.34"/>
+      <rect x="28" y="34" width="62" height="5" rx="2.5" fill="#60A5FA" opacity="0.42"/>
+      <rect x="16" y="54" width="156" height="6" rx="3" fill="#CBD5E1" opacity="0.16"/>
+      <rect x="16" y="68" width="118" height="6" rx="3" fill="#CBD5E1" opacity="0.16"/>
+    </g>
+
+    <g transform="translate(310, 64)">
+      <path d="M 0 -16 L 4 -4 L 16 0 L 4 4 L 0 16 L -4 4 L -16 0 L -4 -4 Z" fill="#FBBF24" stroke="#1E222B" stroke-width="1.5" stroke-linejoin="round"/>
+    </g>
+    <circle cx="334" cy="84" r="4.5" fill="#4ADE80" opacity="0.9"/>
+    <g transform="translate(152, 54)">
+      <path d="M 0 -9 L 2.2 -2.2 L 9 0 L 2.2 2.2 L 0 9 L -2.2 2.2 L -9 0 L -2.2 -2.2 Z" fill="#FF8C5A" opacity="0.9"/>
+    </g>
+    <g transform="translate(476, 332)">
+      <path d="M 0 -10 L 2.5 -2.5 L 10 0 L 2.5 2.5 L 0 10 L -2.5 2.5 L -10 0 L -2.5 -2.5 Z" fill="#FBBF24" opacity="0.88"/>
+    </g>
+  </g>
+
+  <!-- 6. Calm center safe zone for crisp white hero text -->
+  <rect width="1920" height="480" fill="url(#darkCenterAir)"/>
+
+  <!-- 7. Seamless bottom fade into #242832 -->
+  <rect width="1920" height="480" fill="url(#darkBottomFade)"/>
+</svg>

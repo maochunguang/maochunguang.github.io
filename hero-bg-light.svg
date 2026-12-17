@@ -1,0 +1,258 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 480" width="1920" height="480" fill="none">
+  <defs>
+    <!-- Base cloud-slate to warm editorial paper gradient -->
+    <linearGradient id="bgBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EEF3FA"/>
+      <stop offset="35%" stop-color="#F6F7FB"/>
+      <stop offset="50%" stop-color="#FAF8F4"/>
+      <stop offset="65%" stop-color="#F6F7FB"/>
+      <stop offset="100%" stop-color="#EEF3FA"/>
+    </linearGradient>
+
+    <!-- Bottom seamless blend into page #F4F6FA -->
+    <linearGradient id="bottomFade" x1="0%" y1="65%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F4F6FA" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#F4F6FA" stop-opacity="1"/>
+    </linearGradient>
+
+    <!-- Soft watercolor radial blooms -->
+    <radialGradient id="bloomBlueL" cx="14%" cy="38%" r="28%">
+      <stop offset="0%" stop-color="#2B6CB0" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#2B6CB0" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#2B6CB0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bloomCoralL" cx="24%" cy="72%" r="22%">
+      <stop offset="0%" stop-color="#E86A33" stop-opacity="0.14"/>
+      <stop offset="60%" stop-color="#E86A33" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#E86A33" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bloomCoralR" cx="84%" cy="36%" r="28%">
+      <stop offset="0%" stop-color="#E86A33" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#E86A33" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#E86A33" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bloomGoldR" cx="76%" cy="72%" r="22%">
+      <stop offset="0%" stop-color="#D99B26" stop-opacity="0.14"/>
+      <stop offset="60%" stop-color="#2B6CB0" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#D99B26" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="centerAir" cx="50%" cy="50%" r="32%">
+      <stop offset="0%" stop-color="#FAF9F6" stop-opacity="0.88"/>
+      <stop offset="65%" stop-color="#F7F8FC" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F4F6FA" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Drafting dot grid pattern -->
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#2B6CB0" opacity="0.18"/>
+    </pattern>
+
+    <!-- Subtle blueprint lines -->
+    <pattern id="minorGrid" width="112" height="112" patternUnits="userSpaceOnUse">
+      <path d="M 112 0 L 0 0 0 112" fill="none" stroke="#2B6CB0" stroke-width="0.7" opacity="0.08"/>
+    </pattern>
+
+    <!-- Mask to keep center clean & fade edges smoothly -->
+    <radialGradient id="gridMaskGrad" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="white" stop-opacity="0.22"/>
+      <stop offset="48%" stop-color="white" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="white" stop-opacity="1"/>
+    </radialGradient>
+    <mask id="gridMask">
+      <rect width="1920" height="480" fill="url(#gridMaskGrad)"/>
+    </mask>
+  </defs>
+
+  <!-- 1. Base paper canvas & soft watercolor blooms -->
+  <rect width="1920" height="480" fill="url(#bgBase)"/>
+  <rect width="1920" height="480" fill="url(#bloomBlueL)"/>
+  <rect width="1920" height="480" fill="url(#bloomCoralL)"/>
+  <rect width="1920" height="480" fill="url(#bloomCoralR)"/>
+  <rect width="1920" height="480" fill="url(#bloomGoldR)"/>
+
+  <!-- 2. Technical drafting grid -->
+  <g mask="url(#gridMask)">
+    <rect width="1920" height="480" fill="url(#minorGrid)"/>
+    <rect width="1920" height="480" fill="url(#dotGrid)"/>
+  </g>
+
+  <!-- 3. Sweeping architectural drafting arcs -->
+  <g stroke-linecap="round" opacity="0.55">
+    <path d="M -40 420 Q 340 160 660 290" stroke="#2B6CB0" stroke-width="1.4" stroke-dasharray="6 7" opacity="0.38"/>
+    <path d="M 1960 70 Q 1580 320 1260 190" stroke="#E86A33" stroke-width="1.4" stroke-dasharray="6 7" opacity="0.38"/>
+    <circle cx="240" cy="240" r="195" stroke="#2B6CB0" stroke-width="1" stroke-dasharray="4 8" opacity="0.24"/>
+    <circle cx="1680" cy="240" r="195" stroke="#E86A33" stroke-width="1" stroke-dasharray="4 8" opacity="0.24"/>
+  </g>
+
+  <!-- 4. LEFT WING: AI Neural Network + Layered Architecture ("叩开底层") + Code Card -->
+  <g transform="translate(75, 42)">
+    <!-- Isometric stacked system layers (bottom-left) -->
+    <g transform="translate(28, 226)">
+      <!-- Bottom layer -->
+      <path d="M 110 88 L 210 124 L 110 160 L 10 124 Z" fill="#2B6CB0" fill-opacity="0.10" stroke="#2B6CB0" stroke-width="2" stroke-linejoin="round"/>
+      <!-- Middle layer -->
+      <path d="M 110 56 L 210 92 L 110 128 L 10 92 Z" fill="#FFFFFF" fill-opacity="0.82" stroke="#1F242D" stroke-opacity="0.52" stroke-width="2" stroke-linejoin="round"/>
+      <!-- Top active coral layer -->
+      <path d="M 110 24 L 210 60 L 110 96 L 10 60 Z" fill="#E86A33" fill-opacity="0.14" stroke="#E86A33" stroke-width="2.2" stroke-linejoin="round"/>
+      <!-- Vertical dashed guide connectors -->
+      <line x1="110" y1="6" x2="110" y2="24" stroke="#E86A33" stroke-width="1.6" stroke-dasharray="3 3"/>
+      <circle cx="110" cy="5" r="3.5" fill="#E86A33"/>
+      <circle cx="110" cy="60" r="5" fill="#E86A33" fill-opacity="0.85"/>
+    </g>
+
+    <!-- Hand-drawn editorial code window card (top-left) -->
+    <g transform="translate(18, 24)">
+      <rect x="0" y="0" width="212" height="132" rx="14" fill="#FFFFFF" fill-opacity="0.78" stroke="#1F242D" stroke-opacity="0.34" stroke-width="2"/>
+      <line x1="0" y1="30" x2="212" y2="30" stroke="#1F242D" stroke-opacity="0.16" stroke-width="1.5"/>
+      <circle cx="18" cy="15" r="4" fill="#E86A33" opacity="0.85"/>
+      <circle cx="33" cy="15" r="4" fill="#D99B26" opacity="0.85"/>
+      <circle cx="48" cy="15" r="4" fill="#3B8A62" opacity="0.85"/>
+      <!-- Minimalist code syntax bars -->
+      <rect x="18" y="46" width="52" height="7" rx="3.5" fill="#E86A33" opacity="0.7"/>
+      <rect x="78" y="46" width="84" height="7" rx="3.5" fill="#2B6CB0" opacity="0.28"/>
+      <rect x="34" y="65" width="96" height="7" rx="3.5" fill="#1F242D" opacity="0.18"/>
+      <rect x="138" y="65" width="44" height="7" rx="3.5" fill="#3B8A62" opacity="0.45"/>
+      <rect x="34" y="84" width="66" height="7" rx="3.5" fill="#2B6CB0" opacity="0.4"/>
+      <rect x="108" y="84" width="68" height="7" rx="3.5" fill="#D99B26" opacity="0.45"/>
+      <rect x="18" y="103" width="42" height="7" rx="3.5" fill="#E86A33" opacity="0.5"/>
+      <!-- Code symbol </> badge -->
+      <g transform="translate(160, 95)" stroke="#2B6CB0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.8">
+        <path d="M 8 0 L 0 8 L 8 16"/>
+        <path d="M 26 0 L 34 8 L 26 16"/>
+        <path d="M 20 -2 L 14 18"/>
+      </g>
+    </g>
+
+    <!-- Neural Network / Attention Graph (mid-left flowing right) -->
+    <g transform="translate(268, 52)">
+      <!-- Connections -->
+      <g stroke="#2B6CB0" stroke-width="1.5" opacity="0.32">
+        <path d="M 24 44 C 72 44, 72 96, 120 96"/>
+        <path d="M 24 44 C 72 44, 72 28, 120 28"/>
+        <path d="M 24 128 C 72 128, 72 96, 120 96"/>
+        <path d="M 24 128 C 72 128, 72 168, 120 168"/>
+        <path d="M 24 212 C 72 212, 72 168, 120 168"/>
+        <path d="M 24 212 C 72 212, 72 246, 120 246"/>
+        <path d="M 120 28 C 168 28, 168 82, 214 82"/>
+        <path d="M 120 96 C 168 96, 168 82, 214 82"/>
+        <path d="M 120 96 C 168 96, 168 182, 214 182"/>
+        <path d="M 120 168 C 168 168, 168 182, 214 182"/>
+        <path d="M 120 246 C 168 246, 168 182, 214 182"/>
+      </g>
+      <!-- Highlighted active attention path -->
+      <path d="M 24 128 C 72 128, 72 96, 120 96 C 168 96, 168 82, 214 82" stroke="#E86A33" stroke-width="2.4" stroke-linecap="round" opacity="0.72"/>
+
+      <!-- Layer 1 nodes -->
+      <circle cx="24" cy="44" r="8" fill="#FFFFFF" stroke="#2B6CB0" stroke-width="2.2"/>
+      <circle cx="24" cy="128" r="9.5" fill="#E86A33" fill-opacity="0.16" stroke="#E86A33" stroke-width="2.4"/>
+      <circle cx="24" cy="128" r="3.5" fill="#E86A33"/>
+      <circle cx="24" cy="212" r="8" fill="#FFFFFF" stroke="#2B6CB0" stroke-width="2.2"/>
+
+      <!-- Layer 2 nodes -->
+      <circle cx="120" cy="28" r="7.5" fill="#FFFFFF" stroke="#2B6CB0" stroke-width="2"/>
+      <circle cx="120" cy="96" r="10.5" fill="#E86A33" fill-opacity="0.16" stroke="#E86A33" stroke-width="2.4"/>
+      <circle cx="120" cy="96" r="4" fill="#E86A33"/>
+      <circle cx="120" cy="168" r="8" fill="#FFFFFF" stroke="#3B8A62" stroke-width="2.2"/>
+      <circle cx="120" cy="246" r="7.5" fill="#FFFFFF" stroke="#2B6CB0" stroke-width="2"/>
+
+      <!-- Layer 3 output nodes -->
+      <circle cx="214" cy="82" r="11" fill="#D99B26" fill-opacity="0.2" stroke="#D99B26" stroke-width="2.4"/>
+      <circle cx="214" cy="82" r="4.2" fill="#E86A33"/>
+      <circle cx="214" cy="182" r="8.5" fill="#FFFFFF" stroke="#2B6CB0" stroke-width="2.2"/>
+    </g>
+
+    <!-- Small floating spark on left -->
+    <g transform="translate(244, 46)">
+      <path d="M 0 -11 L 2.8 -2.8 L 11 0 L 2.8 2.8 L 0 11 L -2.8 2.8 L -11 0 L -2.8 -2.8 Z" fill="#D99B26" fill-opacity="0.85" stroke="#1F242D" stroke-opacity="0.45" stroke-width="1.5"/>
+    </g>
+  </g>
+
+  <!-- 5. RIGHT WING: Engineering Gears + Agent Pipeline + Signature Eureka Sparks -->
+  <g transform="translate(1335, 38)">
+    <!-- Agent / Backend workflow circuit diagram (mid-right) -->
+    <g transform="translate(14, 62)">
+      <!-- Pipeline tracks -->
+      <path d="M 36 74 H 112 Q 134 74 134 96 V 142 Q 134 164 156 164 H 230" stroke="#2B6CB0" stroke-width="2" stroke-linecap="round" opacity="0.42"/>
+      <path d="M 36 196 H 96 Q 116 196 116 176 V 164" stroke="#E86A33" stroke-width="2" stroke-dasharray="5 5" stroke-linecap="round" opacity="0.58"/>
+      <path d="M 230 164 H 286 Q 308 164 308 142 V 92" stroke="#E86A33" stroke-width="2.2" stroke-linecap="round" opacity="0.65"/>
+
+      <!-- Node pills -->
+      <rect x="0" y="54" width="52" height="40" rx="10" fill="#FFFFFF" fill-opacity="0.82" stroke="#2B6CB0" stroke-width="2"/>
+      <circle cx="26" cy="74" r="6" fill="#2B6CB0" fill-opacity="0.25" stroke="#2B6CB0" stroke-width="2"/>
+
+      <rect x="0" y="176" width="52" height="40" rx="10" fill="#FFFFFF" fill-opacity="0.82" stroke="#3B8A62" stroke-width="2"/>
+      <path d="M 18 196 L 24 202 L 35 190" stroke="#3B8A62" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- Central Agent Node -->
+      <rect x="172" y="138" width="76" height="52" rx="12" fill="#FFFFFF" fill-opacity="0.88" stroke="#E86A33" stroke-width="2.2"/>
+      <g transform="translate(194, 156)" stroke="#E86A33" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 0 0 L 10 8 L 0 16"/>
+        <line x1="15" y1="16" x2="29" y2="16"/>
+      </g>
+    </g>
+
+    <!-- Precision Interlocking Gears (Rust / Engineering motif, top-right) -->
+    <g transform="translate(330, 88)" opacity="0.82">
+      <!-- Larger blue blueprint gear -->
+      <g transform="translate(92, 92)">
+        <circle cx="0" cy="0" r="62" stroke="#2B6CB0" stroke-width="2" stroke-dasharray="8 6" opacity="0.45"/>
+        <circle cx="0" cy="0" r="46" fill="#FFFFFF" fill-opacity="0.72" stroke="#2B6CB0" stroke-width="2.4"/>
+        <circle cx="0" cy="0" r="18" fill="#2B6CB0" fill-opacity="0.14" stroke="#2B6CB0" stroke-width="2.2"/>
+        <!-- Gear teeth -->
+        <g stroke="#2B6CB0" stroke-width="6" stroke-linecap="round">
+          <line x1="0" y1="-55" x2="0" y2="-48"/>
+          <line x1="0" y1="48" x2="0" y2="55"/>
+          <line x1="-55" y1="0" x2="-48" y2="0"/>
+          <line x1="48" y1="0" x2="55" y2="0"/>
+          <line x1="-38" y1="-38" x2="-33" y2="-33"/>
+          <line x1="33" y1="33" x2="38" y2="38"/>
+          <line x1="38" y1="-38" x2="33" y2="-33"/>
+          <line x1="-33" y1="33" x2="-38" y2="38"/>
+        </g>
+      </g>
+      <!-- Smaller coral accent gear -->
+      <g transform="translate(168, 178)">
+        <circle cx="0" cy="0" r="30" fill="#E86A33" fill-opacity="0.12" stroke="#E86A33" stroke-width="2.4"/>
+        <circle cx="0" cy="0" r="11" fill="#FFFFFF" stroke="#E86A33" stroke-width="2.2"/>
+        <g stroke="#E86A33" stroke-width="5" stroke-linecap="round">
+          <line x1="0" y1="-37" x2="0" y2="-32"/>
+          <line x1="0" y1="32" x2="0" y2="37"/>
+          <line x1="-37" y1="0" x2="-32" y2="0"/>
+          <line x1="32" y1="0" x2="37" y2="0"/>
+          <line x1="-26" y1="-26" x2="-22" y2="-22"/>
+          <line x1="22" y1="22" x2="26" y2="26"/>
+          <line x1="26" y1="-26" x2="22" y2="-22"/>
+          <line x1="-22" y1="22" x2="-26" y2="26"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- Notebook blueprint card (bottom-right) -->
+    <g transform="translate(216, 286)">
+      <rect x="0" y="0" width="194" height="92" rx="12" fill="#FFFFFF" fill-opacity="0.76" stroke="#1F242D" stroke-opacity="0.28" stroke-width="1.8"/>
+      <rect x="16" y="18" width="4" height="22" rx="2" fill="#E86A33"/>
+      <rect x="28" y="21" width="96" height="7" rx="3.5" fill="#1F242D" opacity="0.34"/>
+      <rect x="28" y="34" width="62" height="5" rx="2.5" fill="#2B6CB0" opacity="0.32"/>
+      <rect x="16" y="54" width="156" height="6" rx="3" fill="#1F242D" opacity="0.14"/>
+      <rect x="16" y="68" width="118" height="6" rx="3" fill="#1F242D" opacity="0.14"/>
+    </g>
+
+    <!-- Signature 4-point Amber "Ding!" Eureka Sparks (echoing koudingmao-logo.svg) -->
+    <g transform="translate(310, 64)">
+      <path d="M 0 -16 L 4 -4 L 16 0 L 4 4 L 0 16 L -4 4 L -16 0 L -4 -4 Z" fill="#D99B26" stroke="#1F242D" stroke-opacity="0.6" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+    <circle cx="334" cy="84" r="4.5" fill="#3B8A62" stroke="#1F242D" stroke-opacity="0.5" stroke-width="1.6"/>
+    <g transform="translate(152, 54)">
+      <path d="M 0 -9 L 2.2 -2.2 L 9 0 L 2.2 2.2 L 0 9 L -2.2 2.2 L -9 0 L -2.2 -2.2 Z" fill="#E86A33" fill-opacity="0.8"/>
+    </g>
+    <g transform="translate(476, 332)">
+      <path d="M 0 -10 L 2.5 -2.5 L 10 0 L 2.5 2.5 L 0 10 L -2.5 2.5 L -10 0 L -2.5 -2.5 Z" fill="#D99B26" fill-opacity="0.85"/>
+    </g>
+  </g>
+
+  <!-- 6. Center calm luminous breathing zone (keeps logo + title + tagline 100% legible) -->
+  <rect width="1920" height="480" fill="url(#centerAir)"/>
+
+  <!-- 7. Seamless bottom fade into page canvas -->
+  <rect width="1920" height="480" fill="url(#bottomFade)"/>
+</svg>

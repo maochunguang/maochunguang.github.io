@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none">
+  <!-- Warm paper circle badge -->
+  <circle cx="120" cy="120" r="108" fill="#F7F3E9" stroke="#1F242D" stroke-width="6"/>
+  <circle cx="120" cy="120" r="97" fill="none" stroke="#E8DFCE" stroke-width="2" stroke-dasharray="6 6"/>
+
+  <!-- Hat + spark shifted slightly upward to frame brand name below -->
+  <g transform="translate(0, -18)">
+    <!-- Soft shadow under hat -->
+    <ellipse cx="118" cy="172" rx="58" ry="9" fill="#E6DCCB" opacity="0.85"/>
+
+    <!-- Hat crown (hand-drawn geek/creator cap) -->
+    <path d="M58 144 C56 92, 79 68, 118 68 C157 68, 178 92, 176 144 Z"
+          fill="#E86A33" stroke="#1F242D" stroke-width="6" stroke-linejoin="round"/>
+
+    <!-- Subtle highlight on crown -->
+    <path d="M76 114 C80 91, 95 81, 112 79"
+          stroke="#FFAE82" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
+
+    <!-- Tech-blue hatband -->
+    <path d="M57 129 Q117 141 177 129 L177 148 Q117 160 57 148 Z"
+          fill="#2B6CB0" stroke="#1F242D" stroke-width="5.5" stroke-linejoin="round"/>
+
+    <!-- Hat brim -->
+    <path d="M43 150 Q118 171 199 146 Q193 165 118 171 Q53 171 43 150 Z"
+          fill="#1F242D" stroke="#1F242D" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Code symbol </> inside crown -->
+    <g stroke="#FAF7F0" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M98 96 L85 107.5 L98 119"/>
+      <path d="M136 96 L149 107.5 L136 119"/>
+      <path d="M123 92 L111 123"/>
+    </g>
+
+    <!-- Amber "Ding!" Eureka spark at top-right -->
+    <g transform="translate(172, 68)">
+      <path d="M0 -17 L4.2 -4.2 L17 0 L4.2 4.2 L0 17 L-4.2 4.2 L-17 0 L-4.2 -4.2 Z"
+            fill="#D99B26" stroke="#1F242D" stroke-width="3.2" stroke-linejoin="round"/>
+    </g>
+    <circle cx="192" cy="89" r="4.5" fill="#3B8A62" stroke="#1F242D" stroke-width="2.4"/>
+  </g>
+
+  <!-- Brand title under hat -->
+  <text x="122" y="191"
+        text-anchor="middle"
+        fill="#1F242D"
+        font-family="'Noto Sans CJK SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif"
+        font-size="27"
+        font-weight="800"
+        letter-spacing="4">叩叮帽</text>
+
+  <!-- Subtle coral editorial accent bar -->
+  <rect x="98" y="199" width="44" height="4" rx="2" fill="#E86A33"/>
+</svg>
